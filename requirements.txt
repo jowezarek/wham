@@ -1,0 +1,43 @@
+# Exact package versions used to produce the results of the paper (Python 3.12.3).
+#
+# h5py must be built from source with MPI support BEFORE installing this file;
+# see the installation instructions in README.md.
+#
+# PSYDAC is installed from its GitHub repository at a fixed commit of the devel branch
+# (the LST preconditioner used in experiments 2-4 is not contained in any PSYDAC release yet).
+Arpeggio==2.0.3
+contourpy==1.4.0
+cycler==0.12.1
+execnet==2.1.2
+filelock==4.3.2
+fonttools==4.69.1
+gelato==0.12.0
+h5py==3.16.0
+immutabledict==4.3.1
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+meson==1.12.1
+mpi4py==4.1.2
+mpmath==1.4.1
+ninja==1.13.2
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+psydac @ git+https://github.com/pyccel/psydac.git@2f50395da0b3537f0f14cdb0cb22e85877a75d3f
+pyccel==2.2.3
+pyevtk==1.7.0
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+pytest-xdist==3.8.0
+python-dateutil==4.0.0
+PyYAML==6.0.4
+scipy==1.18.1
+sympde==0.20.0
+sympy==1.9
+tblib==3.2.2
+termcolor==3.3.0
+textX==4.4.0
+tzdata==2026.6

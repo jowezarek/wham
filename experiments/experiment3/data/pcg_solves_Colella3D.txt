@@ -1,0 +1,51 @@
+# Experiment 3: PCG solves with the mass matrices M^k of the spline de Rham sequence. space = k,
+# ncells = number of cells per direction, degree = spline degree p of V_h^0 in every direction,
+# niter = number of CG iterations, converged = residual below tol within the maximum number of iterations,
+# t_solve = solve time in seconds averaged over reps solves, t_setup = setup time of the preconditioner in
+# seconds (kron: all spaces of the sequence at once), tol = absolute tolerance on the Euclidean norm of the
+# residual. nan = not measured.
+# domain: Colella3D
+# quadrature: PSYDAC default (degree + 1 points per direction)
+# updated: 2026-10-29 13:11:35
+#
+#     domain     dim   space  ncells  degree  preconditioner   niter  converged                   t_solve                   t_setup    reps       tol
+   Colella3D       3       0      16       5            wham       1       True    1.6044678688049315e-02    2.0937378406524658e+00     100   1.0e-08
+   Colella3D       3       0      16       5             lst       5       True    2.6220211982727049e-02    4.1375160217285156e-02     100   1.0e-08
+   Colella3D       3       0      16       5            kron      10       True    4.4767456054687502e-02    7.0592403411865234e-02     100   1.0e-08
+   Colella3D       3       0      16       5          jacobi      41       True    1.5679176648457846e-01    2.0122528076171875e-04       3   1.0e-08
+   Colella3D       3       0      16       5            none     213       True    7.9802958170572913e-01    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       1      16       5            wham       2       True    1.0862273931503295e-01    8.6629858016967773e+00     100   1.0e-08
+   Colella3D       3       1      16       5             lst      26       True    5.1685985803604129e-01    1.2694168090820312e-01     100   1.0e-08
+   Colella3D       3       1      16       5            kron      28       True    5.4187630176544188e-01    7.0592403411865234e-02     100   1.0e-08
+   Colella3D       3       1      16       5          jacobi     181       True    3.2461000283559165e+00    6.8211555480957031e-04       3   1.0e-08
+   Colella3D       3       1      16       5            none     837       True    1.4787193298339844e+01    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       2      16       5            wham       4       True    1.9371026754379272e-01    8.9258687496185303e+00     100   1.0e-08
+   Colella3D       3       2      16       5             lst      31       True    6.4194074153900149e-01    1.2348318099975586e-01     100   1.0e-08
+   Colella3D       3       2      16       5            kron      33       True    6.6043622732162477e-01    7.0592403411865234e-02     100   1.0e-08
+   Colella3D       3       2      16       5          jacobi     399       True    7.3692714373270674e+00    6.9785118103027344e-04       3   1.0e-08
+   Colella3D       3       2      16       5            none    1000      False    1.8290641307830811e+01    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       3      16       5            wham       3       True    2.5094258785247802e-02    1.9622519016265869e+00     100   1.0e-08
+   Colella3D       3       3      16       5             lst       9       True    3.3377602100372314e-02    4.0782928466796875e-02     100   1.0e-08
+   Colella3D       3       3      16       5            kron      21       True    7.1671860218048097e-02    7.0592403411865234e-02     100   1.0e-08
+   Colella3D       3       3      16       5          jacobi     405       True    1.2030863761901855e+00    1.7571449279785156e-04       3   1.0e-08
+   Colella3D       3       3      16       5            none    1000      False    2.8914329210917153e+00    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       0      32       3            wham       1       True    3.1375160217285154e-02    2.0206441879272461e+00     100   1.0e-08
+   Colella3D       3       0      32       3             lst       3       True    3.4995818138122560e-02    9.4570159912109375e-02     100   1.0e-08
+   Colella3D       3       0      32       3            kron      11       True    9.7237360477447507e-02    8.6636066436767578e-02     100   1.0e-08
+   Colella3D       3       0      32       3          jacobi      17       True    1.2246306737263997e-01    1.1997222900390625e-03       3   1.0e-08
+   Colella3D       3       0      32       3            none     102       True    6.9426655769348145e-01    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       1      32       3            wham       3       True    2.4860657930374144e-01    8.5289771556854248e+00     100   1.0e-08
+   Colella3D       3       1      32       3             lst      26       True    8.9287652492523195e-01    2.7540636062622070e-01     100   1.0e-08
+   Colella3D       3       1      32       3            kron      28       True    9.1918280601501468e-01    8.6636066436767578e-02     100   1.0e-08
+   Colella3D       3       1      32       3          jacobi      81       True    2.2473536332448325e+00    2.0787715911865234e-03       3   1.0e-08
+   Colella3D       3       1      32       3            none     323       True    8.7103872299194336e+00    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       2      32       3            wham       5       True    2.7311817407608030e-01    8.6932559013366699e+00     100   1.0e-08
+   Colella3D       3       2      32       3             lst      32       True    8.3185916900634771e-01    2.7942872047424316e-01     100   1.0e-08
+   Colella3D       3       2      32       3            kron      35       True    8.4825905799865720e-01    8.6636066436767578e-02     100   1.0e-08
+   Colella3D       3       2      32       3          jacobi     133       True    2.6207203070322671e+00    2.3138523101806641e-03       3   1.0e-08
+   Colella3D       3       2      32       3            none     419       True    8.1038450400034581e+00    0.0000000000000000e+00       3   1.0e-08
+   Colella3D       3       3      32       3            wham       3       True    2.7956321239471435e-02    1.8804259300231934e+00     100   1.0e-08
+   Colella3D       3       3      32       3             lst       5       True    2.3975627422332765e-02    8.8311433792114258e-02     100   1.0e-08
+   Colella3D       3       3      32       3            kron      22       True    8.5342617034912110e-02    8.6636066436767578e-02     100   1.0e-08
+   Colella3D       3       3      32       3          jacobi     110       True    2.7666449546813965e-01    6.4039230346679688e-04       3   1.0e-08
+   Colella3D       3       3      32       3            none     324       True    7.7907729148864746e-01    0.0000000000000000e+00       3   1.0e-08

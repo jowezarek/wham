@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{$M^0$} & \multicolumn{2}{c}{$M^1$}\\
+Method & Colella & Kite & Colella & Kite\\
+\midrule
+WHAM   & 1 / $7.95\!\times\!10^{-4}$ & 1 / $7.83\!\times\!10^{-4}$ & 3 / $4.38\!\times\!10^{-3}$ & 18 / $2.01\!\times\!10^{-2}$\\
+LST    & 3 / $9.93\!\times\!10^{-4}$ & 2 / $7.64\!\times\!10^{-4}$ & 30 / $2.10\!\times\!10^{-2}$ & 81 / $5.45\!\times\!10^{-2}$\\
+Kron.  & 13 / $2.92\!\times\!10^{-3}$ & 20 / $4.46\!\times\!10^{-3}$ & 33 / $1.91\!\times\!10^{-2}$ & 80 / $4.41\!\times\!10^{-2}$\\
+Jacobi & 20 / $2.11\!\times\!10^{-3}$ & 29 / $3.06\!\times\!10^{-3}$ & 73 / $2.51\!\times\!10^{-2}$ & 174 / $6.32\!\times\!10^{-2}$\\
+None   & 92 / $8.49\!\times\!10^{-3}$ & 182 / $1.69\!\times\!10^{-2}$ & 155 / $4.68\!\times\!10^{-2}$ & 527 / $1.58\!\times\!10^{-1}$\\
+\midrule
+& \multicolumn{2}{c}{$M^2$}\\
+Method & Colella & Kite\\
+\midrule
+WHAM   & 2 / $8.77\!\times\!10^{-4}$ & 2 / $8.73\!\times\!10^{-4}$\\
+LST    & 4 / $1.02\!\times\!10^{-3}$ & 4 / $1.01\!\times\!10^{-3}$\\
+Kron.  & 21 / $3.59\!\times\!10^{-3}$ & 30 / $5.06\!\times\!10^{-3}$\\
+Jacobi & 53 / $3.25\!\times\!10^{-3}$ & 52 / $3.31\!\times\!10^{-3}$\\
+None   & 118 / $6.12\!\times\!10^{-3}$ & 152 / $7.77\!\times\!10^{-3}$\\
+\bottomrule
+\end{tabular}
+\caption{Two-dimensional PCG solves, $64$ cells per direction and degree $p=3$. Each entry gives the number of iterations and the solve time in seconds.}
+\label{tab:pcg-2d-p3}
+\end{table}

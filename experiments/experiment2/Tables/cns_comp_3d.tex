@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{$M^0$} & \multicolumn{2}{c}{$M^1$}\\
+Method & C3D & Blade & C3D & Blade\\
+\midrule
+WHAM   & 1.19 & 1.29 & 1.94 & 7.96\\
+LST    & 4.22 & 1.30 & 14.0 & 27.2\\
+Kron.  & 4.09 & 32.6 & 11.9 & $6.50\times10^{4}$\\
+Jacobi & $2.09\times10^{5}$ & $2.22\times10^{5}$ & $1.19\times10^{5}$ & $1.43\times10^{5}$\\
+\midrule
+& \multicolumn{2}{c}{$M^2$} & \multicolumn{2}{c}{$M^3$}\\
+Method & C3D & Blade & C3D & Blade\\
+\midrule
+WHAM   & 1.94 & 7.93 & 1.17 & 1.24\\
+LST    & 11.9 & 25.9 & 2.27 & 1.26\\
+Kron.  & 11.9 & $5.45\times10^{4}$ & 4.08 & 31.7\\
+Jacobi & $4.29\times10^{4}$ & $5.11\times10^{4}$ & $9.61\times10^{3}$ & $8.94\times10^{3}$\\
+\bottomrule
+\end{tabular}
+\caption{Three-dimensional condition numbers $\kappasp(BM^k)$ for each preconditioner $B$, $8$ cells per direction and degree $p=4$. ``C3D'' denotes the extruded Colella domain.}
+\label{tab:cns-comp-3d}
+\end{table}

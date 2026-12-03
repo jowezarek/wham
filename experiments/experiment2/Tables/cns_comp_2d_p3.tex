@@ -1,0 +1,17 @@
+\begin{table}[tbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{$M^0$} & \multicolumn{2}{c}{$M^1$} & \multicolumn{2}{c}{$M^2$}\\
+Method & Colella & Kite & Colella & Kite & Colella & Kite\\
+\midrule
+WHAM   & 1.01 & 1.00 & 3.33 & 18.9 & 1.01 & 1.00\\
+LST    & 1.06 & 1.03 & 13.2 & 80.2 & 1.03 & 1.02\\
+Kron.  & 4.37 & 8.87 & 14.8 & 80.3 & 4.37 & 8.82\\
+Jacobi & 386 & 381 & 275 & 695 & 58.0 & 58.2\\
+\bottomrule
+\end{tabular}
+\caption{Two-dimensional condition numbers $\kappasp(BM^k)$ for each preconditioner $B$, $64$ cells per direction and degree $p=3$.}
+\label{tab:cns-comp-2d-p3}
+\end{table}

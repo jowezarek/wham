@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Python, pyccel and PSYDAC caches (regenerated automatically)
+__pycache__/
+__epyccel__/
+__gpyccel__/
+__psydac__/
+
+# Field snapshots of experiment 4 (large; regenerate with --snapshots)
+fields/
+
+# VTU files of the domains for Figure 1 (regenerate with domain_to_vtu.py)
+domains_vtu/

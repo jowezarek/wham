@@ -1,0 +1,13 @@
+# Experiment 2: spectral condition numbers of the mass matrices M^k of the spline de Rham sequence,
+# preconditioned with the WHAM, LST, Kronecker (kron) and Jacobi preconditioners. space = k,
+# ncells = number of cells per direction, degree = spline degree p of V_h^0 in every direction.
+# nan = not computed.
+# domain: Blade
+# quadrature: PSYDAC default (degree + 1 points per direction)
+# updated: 2026-10-29 11:39:59
+#
+#     domain           dim         space        ncells        degree                kappa_wham                 kappa_lst                kappa_kron              kappa_jacobi
+       Blade             3             0             8             4    1.2934408478122732e+00    1.3005192950166784e+00    3.2644955483769188e+01    2.2172924562126951e+05
+       Blade             3             1             8             4    7.9584640603962855e+00    2.7173938219915968e+01    6.5001745801771736e+04    1.4293952680918411e+05
+       Blade             3             2             8             4    7.9301178303731596e+00    2.5873999175744864e+01    5.4477894062970881e+04    5.1117398618500571e+04
+       Blade             3             3             8             4    1.2391988745547737e+00    1.2612594292163810e+00    3.1686459271490286e+01    8.9396582962332777e+03

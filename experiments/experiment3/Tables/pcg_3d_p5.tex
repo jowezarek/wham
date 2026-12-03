@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{$M^0$} & \multicolumn{2}{c}{$M^1$}\\
+Method & C3D & Blade & C3D & Blade\\
+\midrule
+WHAM   & 1 / $1.60\!\times\!10^{-2}$ & 1 / $1.60\!\times\!10^{-2}$ & 2 / $1.09\!\times\!10^{-1}$ & 3 / $2.58\!\times\!10^{-1}$\\
+LST    & 5 / $2.62\!\times\!10^{-2}$ & 3 / $1.71\!\times\!10^{-2}$ & 26 / $5.17\!\times\!10^{-1}$ & 39 / $1.36$\\
+Kron.  & 10 / $4.48\!\times\!10^{-2}$ & 27 / $1.16\!\times\!10^{-1}$ & 28 / $5.42\!\times\!10^{-1}$ & $>1000$ / $>33.1$\\
+Jacobi & 41 / $1.57\!\times\!10^{-1}$ & 35 / $1.33\!\times\!10^{-1}$ & 181 / $3.25$ & 270 / $8.72$\\
+None   & 213 / $7.98\!\times\!10^{-1}$ & 228 / $8.47\!\times\!10^{-1}$ & 837 / $14.8$ & $>1000$ / $>31.9$\\
+\midrule
+& \multicolumn{2}{c}{$M^2$} & \multicolumn{2}{c}{$M^3$}\\
+Method & C3D & Blade & C3D & Blade\\
+\midrule
+WHAM   & 4 / $1.94\!\times\!10^{-1}$ & 7 / $4.83\!\times\!10^{-1}$ & 3 / $2.51\!\times\!10^{-2}$ & 3 / $2.53\!\times\!10^{-2}$\\
+LST    & 31 / $6.42\!\times\!10^{-1}$ & 45 / $1.42$ & 9 / $3.34\!\times\!10^{-2}$ & 6 / $2.39\!\times\!10^{-2}$\\
+Kron.  & 33 / $6.60\!\times\!10^{-1}$ & $>1000$ / $>30.3$ & 21 / $7.17\!\times\!10^{-2}$ & 62 / $2.06\!\times\!10^{-1}$\\
+Jacobi & 399 / $7.37$ & 488 / $14.3$ & 405 / $1.20$ & 393 / $1.16$\\
+None   & $>1000$ / $>18.3$ & $>1000$ / $>29.1$ & $>1000$ / $>2.89$ & $>1000$ / $>2.89$\\
+\bottomrule
+\end{tabular}
+\caption{Three-dimensional PCG solves, $16$ cells per direction and degree $p=5$. Each entry gives the number of iterations and the solve time in seconds; C3D as in Table~\ref{tab:cns-comp-3d}.}
+\label{tab:pcg-3d-p5}
+\end{table}

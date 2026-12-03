@@ -1,0 +1,51 @@
+# Experiment 3: PCG solves with the mass matrices M^k of the spline de Rham sequence. space = k,
+# ncells = number of cells per direction, degree = spline degree p of V_h^0 in every direction,
+# niter = number of CG iterations, converged = residual below tol within the maximum number of iterations,
+# t_solve = solve time in seconds averaged over reps solves, t_setup = setup time of the preconditioner in
+# seconds (kron: all spaces of the sequence at once), tol = absolute tolerance on the Euclidean norm of the
+# residual. nan = not measured.
+# domain: Blade
+# quadrature: PSYDAC default (degree + 1 points per direction)
+# updated: 2026-10-29 13:28:48
+#
+#     domain     dim   space  ncells  degree  preconditioner   niter  converged                   t_solve                   t_setup    reps       tol
+       Blade       3       0      16       5            wham       1       True    1.6000492572784422e-02    3.6925907135009766e+00     100   1.0e-08
+       Blade       3       0      16       5             lst       3       True    1.7147428989410400e-02    4.2492866516113281e-02     100   1.0e-08
+       Blade       3       0      16       5            kron      27       True    1.1573386192321777e-01    7.5332403182983398e-02       3   1.0e-08
+       Blade       3       0      16       5          jacobi      35       True    1.3260444005330405e-01    2.1839141845703125e-04       3   1.0e-08
+       Blade       3       0      16       5            none     228       True    8.4726484616597497e-01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       1      16       5            wham       3       True    2.5783977031707761e-01    2.2726878404617310e+01     100   1.0e-08
+       Blade       3       1      16       5             lst      39       True    1.3555778646469117e+00    1.3389015197753906e-01     100   1.0e-08
+       Blade       3       1      16       5            kron    1000      False    3.3135696411132812e+01    7.5332403182983398e-02       3   1.0e-08
+       Blade       3       1      16       5          jacobi     270       True    8.7235174179077148e+00    6.8664550781250000e-04       3   1.0e-08
+       Blade       3       1      16       5            none    1000      False    3.1905255476633709e+01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       2      16       5            wham       7       True    4.8324769496917724e-01    2.1972940921783447e+01     100   1.0e-08
+       Blade       3       2      16       5             lst      45       True    1.4199558663368226e+00    1.2772035598754883e-01     100   1.0e-08
+       Blade       3       2      16       5            kron    1000      False    3.0316898902257282e+01    7.5332403182983398e-02       3   1.0e-08
+       Blade       3       2      16       5          jacobi     488       True    1.4294942061106363e+01    7.6937675476074219e-04       3   1.0e-08
+       Blade       3       2      16       5            none    1000      False    2.9131885687510174e+01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       3      16       5            wham       3       True    2.5300951004028321e-02    3.1387705802917480e+00     100   1.0e-08
+       Blade       3       3      16       5             lst       6       True    2.3861660957336425e-02    4.2851209640502930e-02     100   1.0e-08
+       Blade       3       3      16       5            kron      62       True    2.0633172988891602e-01    7.5332403182983398e-02       3   1.0e-08
+       Blade       3       3      16       5          jacobi     393       True    1.1559563477834065e+00    1.7952919006347656e-04       3   1.0e-08
+       Blade       3       3      16       5            none    1000      False    2.8857800960540771e+00    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       0      32       3            wham       1       True    3.1267056465148928e-02    3.2437369823455811e+00     100   1.0e-08
+       Blade       3       0      32       3             lst       2       True    2.5742864608764647e-02    9.7235202789306641e-02     100   1.0e-08
+       Blade       3       0      32       3            kron      26       True    2.2826631863911948e-01    8.4613084793090820e-02       3   1.0e-08
+       Blade       3       0      32       3          jacobi      15       True    1.1006069183349609e-01    7.6436996459960938e-04       3   1.0e-08
+       Blade       3       0      32       3            none     125       True    8.6088975270589196e-01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       1      32       3            wham       6       True    7.8697791576385501e-01    2.0137284517288208e+01     100   1.0e-08
+       Blade       3       1      32       3             lst      40       True    2.3991784930229185e+00    2.7605843544006348e-01     100   1.0e-08
+       Blade       3       1      32       3            kron    1000      False    5.7095204353332520e+01    8.4613084793090820e-02       3   1.0e-08
+       Blade       3       1      32       3          jacobi     130       True    6.9374914964040117e+00    3.4632682800292969e-03       3   1.0e-08
+       Blade       3       1      32       3            none    1000      False    5.2563610633214317e+01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       2      32       3            wham      11       True    9.8222183227539062e-01    1.9433037281036377e+01     100   1.0e-08
+       Blade       3       2      32       3             lst      46       True    2.0340681123733519e+00    2.8327393531799316e-01     100   1.0e-08
+       Blade       3       2      32       3            kron    1000      False    4.1908316691716514e+01    8.4613084793090820e-02       3   1.0e-08
+       Blade       3       2      32       3          jacobi     186       True    7.0778505802154541e+00    2.3570060729980469e-03       3   1.0e-08
+       Blade       3       2      32       3            none    1000      False    3.7343491236368813e+01    0.0000000000000000e+00       3   1.0e-08
+       Blade       3       3      32       3            wham       3       True    2.7915811538696288e-02    3.0234901905059814e+00     100   1.0e-08
+       Blade       3       3      32       3             lst       6       True    2.7711501121520998e-02    8.9795589447021484e-02     100   1.0e-08
+       Blade       3       3      32       3            kron      64       True    2.6343448956807453e-01    8.4613084793090820e-02       3   1.0e-08
+       Blade       3       3      32       3          jacobi     103       True    2.6300978660583496e-01    6.1368942260742188e-04       3   1.0e-08
+       Blade       3       3      32       3            none     690       True    1.6603432496388753e+00    0.0000000000000000e+00       3   1.0e-08

@@ -1,0 +1,41 @@
+# Experiment 3: PCG solves with the mass matrices M^k of the spline de Rham sequence. space = k,
+# ncells = number of cells per direction, degree = spline degree p of V_h^0 in every direction,
+# niter = number of CG iterations, converged = residual below tol within the maximum number of iterations,
+# t_solve = solve time in seconds averaged over reps solves, t_setup = setup time of the preconditioner in
+# seconds (kron: all spaces of the sequence at once), tol = absolute tolerance on the Euclidean norm of the
+# residual. nan = not measured.
+# domain: Kite
+# quadrature: PSYDAC default (degree + 1 points per direction)
+# updated: 2026-10-29 13:10:53
+#
+#     domain     dim   space  ncells  degree  preconditioner   niter  converged                   t_solve                   t_setup    reps       tol
+        Kite       2       0      16       6            wham       1       True    2.5352716445922849e-04    1.0618786811828613e+00     100   1.0e-08
+        Kite       2       0      16       6             lst       4       True    4.5110464096069334e-04    2.0098209381103516e-02     100   1.0e-08
+        Kite       2       0      16       6            kron      20       True    1.3434314727783204e-03    4.2393445968627930e-02     100   1.0e-08
+        Kite       2       0      16       6          jacobi     372       True    1.4245907465616861e-02    2.9087066650390625e-05       3   1.0e-08
+        Kite       2       0      16       6            none     383       True    1.2514909108479818e-02    0.0000000000000000e+00       3   1.0e-08
+        Kite       2       1      16       6            wham      18       True    6.8341231346130370e-03    3.0546996593475342e+00     100   1.0e-08
+        Kite       2       1      16       6             lst      77       True    2.0638592243194580e-02    3.9728641510009766e-02     100   1.0e-08
+        Kite       2       1      16       6            kron      75       True    1.4594173431396485e-02    4.2393445968627930e-02     100   1.0e-08
+        Kite       2       1      16       6          jacobi    1000      False    1.3233566284179688e-01    8.5115432739257812e-05       3   1.0e-08
+        Kite       2       1      16       6            none    1000      False    1.0633611679077148e-01    0.0000000000000000e+00       3   1.0e-08
+        Kite       2       2      16       6            wham       2       True    3.2146453857421873e-04    1.3848292827606201e+00     100   1.0e-08
+        Kite       2       2      16       6             lst       5       True    4.8438787460327150e-04    1.9770622253417969e-02     100   1.0e-08
+        Kite       2       2      16       6            kron      27       True    1.5349745750427245e-03    4.2393445968627930e-02     100   1.0e-08
+        Kite       2       2      16       6          jacobi     520       True    1.5374183654785156e-02    3.3378601074218750e-05       3   1.0e-08
+        Kite       2       2      16       6            none    1000      False    2.3665666580200195e-02    0.0000000000000000e+00       3   1.0e-08
+        Kite       2       0      64       3            wham       1       True    7.8310489654541014e-04    1.0578606128692627e+00     100   1.0e-08
+        Kite       2       0      64       3             lst       2       True    7.6395273208618164e-04    3.2391786575317383e-02     100   1.0e-08
+        Kite       2       0      64       3            kron      20       True    4.4617915153503419e-03    4.7870874404907227e-02     100   1.0e-08
+        Kite       2       0      64       3          jacobi      29       True    3.0558109283447266e-03    7.2002410888671875e-05       3   1.0e-08
+        Kite       2       0      64       3            none     182       True    1.6938527425130207e-02    0.0000000000000000e+00       3   1.0e-08
+        Kite       2       1      64       3            wham      18       True    2.0065326690673829e-02    3.1210472583770752e+00     100   1.0e-08
+        Kite       2       1      64       3             lst      81       True    5.4477024078369143e-02    4.9251794815063477e-02     100   1.0e-08
+        Kite       2       1      64       3            kron      80       True    4.4103295803070069e-02    4.7870874404907227e-02     100   1.0e-08
+        Kite       2       1      64       3          jacobi     174       True    6.3154538472493485e-02    1.7237663269042969e-04       3   1.0e-08
+        Kite       2       1      64       3            none     527       True    1.5796693166097006e-01    0.0000000000000000e+00       3   1.0e-08
+        Kite       2       2      64       3            wham       2       True    8.7300777435302731e-04    1.2864010334014893e+00     100   1.0e-08
+        Kite       2       2      64       3             lst       4       True    1.0144233703613282e-03    2.4820089340209961e-02     100   1.0e-08
+        Kite       2       2      64       3            kron      30       True    5.0562477111816403e-03    4.7870874404907227e-02     100   1.0e-08
+        Kite       2       2      64       3          jacobi      52       True    3.3074220021565757e-03    5.3405761718750000e-05       3   1.0e-08
+        Kite       2       2      64       3            none     152       True    7.7685515085856123e-03    0.0000000000000000e+00       3   1.0e-08
