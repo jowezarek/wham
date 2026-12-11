@@ -2,7 +2,7 @@
 
 This repository contains the code and data needed to reproduce the numerical results of
 
-> J. Owezarek and W. Barham, *Compatible Weight-Adjusted Mass Preconditioning*, preprint (2026). <!-- TODO: arXiv link -->
+> J. Owezarek and W. Barham, *Compatible Weight-Adjusted Mass Preconditioning*, [preprint (2026)](https://arxiv.org/abs/2612.17006).
 
 It provides an implementation of the WeigHt-Adjusted Mass (WHAM) preconditioner for mass matrices of mapped tensor-product spline de Rham spaces, built on the finite element library [PSYDAC](https://github.com/pyccel/psydac), and the scripts of the four numerical experiments of Section 6.
 
